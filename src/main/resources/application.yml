@@ -1,0 +1,12 @@
+tcp:
+  port: 5008
+  backlog: 50
+server:
+  port: 8080 # si je veux exposer une API HTTP parrallele
+logging:
+  level:
+    root: INFO
+    com.example.tcpsvc: DEBUG
+spring:
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
